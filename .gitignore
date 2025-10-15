@@ -1,0 +1,15 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+node_modules/
+*.wav
+*.mp3
+temp_audio_*
+.pytest_cache/
+.coverage
+htmlcov/
